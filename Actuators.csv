@@ -1,0 +1,4 @@
+Model,Previous Name,Gear Ratio,Outer Diameter (mm),Thickness (mm),Input Voltage (V),Rated Speed (RPM),Rated Torque (Nm),Peak Torque (Nm),Rated Power (W),Rated Current (A),Peak Current (A),Efficiency (%),Pole Pairs,Anti-Force Torque (Nm),Backlash (arcmin),Axial Payload (N),Radial Payload (N),Inertia (kg.cm2),Encoder (bit),Communication,Weight (kg)
+RMD-X10-P35-100-C-N,RMD-X10 S2 1:35,35,122,74,48,50,50,100,265,6.7,13.5,82,21,2.88,15,1625,2250,198.6,14/14,"CAN:1M/RS485:115200/500K/1M/2.5M",1.7
+RMD-X10-P7-40-C-N,RMD-X10 1:7,7,122,53,48,165,15,40,265,6.5,15,82,21,0.62,10,1625,2250,39.7,14/14,"CAN:1M/RS485:115200/500K/1M/2.5M",1.15
+RMD-X8-P6-20-C-N,RMD-X8 Pro 1:6,6,98,52,48,190,10,20,200,5.2,10.5,80,20,0.4,10,985,1250,20,14/14,"CAN:1M/RS485:115200/500K/1M/2.5M",0.78

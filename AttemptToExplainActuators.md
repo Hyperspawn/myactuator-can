@@ -1,0 +1,12 @@
+| Actuator / Joint | Actuator shown | Use in the robot |
+|---|---|---|
+| **Arm Twister** | 2x RMD-X8 Pro 1:9 yaw (inside of arm) (left and right) | Rotates the upper arm around its longitudinal axis. This gives the arm internal/external rotation and helps orient the elbow, forearm, and hand during manipulation. |
+| **Elbow Bender** | 2x RMD-X8 Pro 1:9 pitch (inside of arm) (left and right) | Produces elbow flexion and extension. It brings the forearm toward or away from the upper arm for reaching, lifting, carrying, tool use, etc. |
+| **Wrist Articulator** | 2xRMD-X8 Pro 1:9 yaw (outside of arm) (left and right) | Controls wrist articulation, allowing the hand to change orientation relative to the forearm. It is important for manipulating objects without requiring the entire arm to reposition. |
+| **Shoulder Extender** | 2xRMD-X8 Pro 1:9 roll (top of arm) (left and right) | Moves the arm outward/inward from the torso. Functionally this provides a shoulder abduction/adduction-type motion and increases the robot's lateral reach. |
+| **Shoulder Rotator** | 2xRMD-X10 1:7 V3 pitch (left and right) | Provides the major rotational motion of the shoulder/arm assembly. It allows the arm to rotate through a large angular range and acts as one of the primary shoulder DOFs. |
+| **Leg Rotator** | 2xRMD-X10 1:7 V3 yaw | Rotates the complete leg around the vertical/longitudinal axis. This provides hip yaw, allowing the feet and knees to turn inward/outward and enabling turning during walking. |
+| **Hip Spreader** | 2xRMD-X10 1:7 V3 roll (left and right) (Butt) | Moves the leg sideways relative to the pelvis. It provides hip abduction/adduction and is critical for stepping sideways, widening stance, and maintaining lateral balance. |
+| **Waist Pivot** | 2xRMD-X10-S2 1:35 pitch (left and right) (right above CEM60) | Tilts the upper body forward and backward relative to the pelvis. It provides torso pitch and is useful for bending, reaching, balancing, lifting, and shifting the center of mass. |
+| **Knee Bender** | 2xCEM60 (left and right) | Drives the knee flexion/extension mechanism through the four-bar linkage. It supports body weight while allowing crouching, walking, stepping, standing up, and shock absorption. |
+| **Calf–Foot Flexor** | 4xRMD-X8 Pro 1:9 (2 each left and right) | Drives the ankle/foot linkage using connecting rods. It controls foot movement relative to the lower leg, particularly ankle flexion/extension, which is essential for push-off, landing, balance, and adapting the foot angle during walking. |

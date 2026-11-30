@@ -1,5 +1,10 @@
 # MyActuator RMD Actuators Integration Guide for Dropbear
 
+[Dropbear](https://github.com/Hyperspawn/Dropbear) › Actuators › **myactuator-can**
+
+[![code: PolyForm Noncommercial](https://img.shields.io/badge/code-PolyForm%20Noncommercial%201.0-1f6feb)](LICENSE) [![assets: CC BY-NC-SA 4.0](https://img.shields.io/badge/assets-CC%20BY--NC--SA%204.0-8250df)](LICENSE-ASSETS)
+
+
 tried to put together a guide documenting my exp with myactuator servos while building **Dropbear**. I've put some docs and softwares I used along the way with my firmware code etc.
 
 ---
@@ -631,3 +636,12 @@ Check out my factory visit video: https://photos.app.goo.gl/Zsanz9FSKmc7ZVjC8
 If you're considering MyActuator servos, definitely reach out to Arics directly. He knows robotics and will take care of you.
 
 ---e
+
+## How it fits
+
+Part of **Actuators** (The motors: drivers, selection, benches). Hub: [myactuator-can](https://github.com/Hyperspawn/myactuator-can). Neighbours: [dropbear_actuators](https://github.com/Hyperspawn/dropbear_actuators), [actuator-testbench](https://github.com/Hyperspawn/actuator-testbench).
+The whole ecosystem: [Dropbear](https://github.com/Hyperspawn/Dropbear) (start there) · docs: [dropbear_docs](https://github.com/Hyperspawn/dropbear_docs).
+
+## Licence
+
+Code: [PolyForm Noncommercial 1.0.0](LICENSE). Everything else (CAD, models, docs, images, video, data, weights): [CC BY-NC-SA 4.0](LICENSE-ASSETS). Noncommercial use, sharing and remixing are welcome; commercial use needs a license from [Hyperspawn](https://hyperspawn.co) (priyanshu@hyperspawn.co). Files published here before 2026-11-30 keep the MIT licence they were published under (LICENSE-2025). "Dropbear" and "Hyperspawn" are trademarks: see [TRADEMARKS.md](TRADEMARKS.md).
